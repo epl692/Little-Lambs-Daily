@@ -3,7 +3,7 @@
 Running log. Where SPEC.md and the framework disagree, the framework wins and the conflict is recorded here.
 
 ## D-001 Framework consumption
-Git submodule at `framework/`, pinned to `356cfc8` (master, includes 004 blob sync). The repo root is an npm workspace
+Git submodule at `framework/`, pinned to `a4865e2` (master: blob sync, app approval hooks, device-link routes, `unconfirmed()`, hardened relay/sync protocol). The repo root is an npm workspace
 over `framework/packages/*`, so `@sync/*` resolve to the framework's TypeScript source (as in its own sample app).
 `tsconfig.json` repeats the framework's `paths` with a `framework/` prefix.
 
